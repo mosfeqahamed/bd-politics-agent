@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.env
+data/chroma/
+data/articles.db
+data/articles.db-journal
+data/logs/
+.DS_Store
+.scrapy/
